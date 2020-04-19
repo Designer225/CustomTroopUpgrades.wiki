@@ -10,7 +10,7 @@ So this might be your directory:
 |-CustomTroopUpgradesData
 ```
 
-Barring format-breaking changes, the XML method should work every update.
+Barring format-breaking changes, the XML method should work every update. It will do nothing without this mod, either, but that is fine.
 
 ## Format
 The root node of the XML file must be a `CustomTroopUpgrades` node:
