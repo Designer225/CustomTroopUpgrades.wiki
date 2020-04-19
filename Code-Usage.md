@@ -1,7 +1,7 @@
 Custom troop upgrade paths can be specified in code. This one is a bit more experimental, so use the [XML method](https://github.com/Designer225/CustomTroopUpgrades/wiki/XML-Documentation) for stability.
 
 ## Setup
-Reference CustomTroopUpgrades.dll in your module project. Then, either include it in your module's bin/Win64_Shipping_Client folder, or add `CustomTroopUpgrades` as your module dependency. **Loading the DLL as a sub-module in theory should not cause problems with the original mod or other mods that do the same, but as precautions pleas don't.**
+Reference CustomTroopUpgrades.dll in your module project. Then, either include it in your module's bin/Win64_Shipping_Client folder, or add `CustomTroopUpgrades` as your module dependency. **Loading the DLL as a sub-module in theory should not cause problems with the original mod or other mods that do the same, but as precautions please don't.**
 
 **Note:** both methods have their benefits and drawbacks.
 * On the one hand, adding this mod as your dependency allows your mod to not have to include `CustomTroopUpgrades.dll` every build, but complications might arise if the assembly has its version number updated, and depending on how you wrote your code, your DLLs might not work if this mod is not loaded.
