@@ -1,15 +1,17 @@
 An XML file can be used to add or delete troop upgrade targets for any troop, provided both troops exist and the right module is loaded.
 
-### Setup
+## Setup
 All XML files used by this mod need to be in the CustomTroopUpgradesData directory of your module folder, as this mod only loads data from that folder.
 
-### Format
+Barring format-breaking changes, this should work every update.
+
+## Format
 The root node of the XML file must be a `CustomTroopUpgrades` node:
 ```xml
 <CustomTroopUpgrades Module="SturgianArmyReDone">
 ```
 Attributes:
-* `Module` (optional): Specifies the module that needs to be loaded before this `CustomTroopUpgrades` set can be used. Defaults to `SandBoxCore` if not specified. It is recommended that you specify this attribute unless you are modifying the upgrade paths of vanilla units only.
+* `Module` (optional): Specifies the module that needs to be loaded before this `CustomTroopUpgrades` set can be used. Defaults to `SandBoxCore` if not specified. **It is recommended that you specify this attribute unless you are modifying the upgrade paths of vanilla units only.**
 
 Within a `CustomTroopUpgrades` node, you can specify the each `CustomTroopUpgrade` that needs to be added or deleted:
 ```xml
@@ -17,11 +19,11 @@ Within a `CustomTroopUpgrades` node, you can specify the each `CustomTroopUpgrad
 ```
 Attributes:
 * `Source`: The character whose upgrade paths should be modified.
-* `Destination`: The character whom the `Source` should upgrade to.
+* `Destination`: The character to whom the `Source` should upgrade to.
 * `DeleteUpgradePath` (optional): Specifies if this upgrade path should be deleted instead. Defaults to `false` if not specified, meaning by default this upgrade path will be added if it does not already exist.
 
-### Example
-This example XML file, included in the mod, adds units obsoleted by Sturgian and Varyag Troop Overhaul upgrades to their newer counterparts so that they do not miss out on the upgrades.
+## Example
+This example XML file, included in the mod, adds units obsoleted by Sturgian and Varyag Troop Overhaul upgrades to their modded counterparts so that they do not miss out on the upgrades.
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <CustomTroopUpgrades Module="SturgianArmyReDone">
