@@ -1,4 +1,4 @@
-An XML file can be used to add or delete troop upgrade targets for any troop, provided both troops exist.
+An XML file can be used to add or delete troop upgrade targets for any troop, provided both troops exist and the right module is loaded.
 
 ### Directory
 All XML files used by this mod need to be in the CustomTroopUpgradesData directory of your module folder, as this mod only loads data from that folder.
