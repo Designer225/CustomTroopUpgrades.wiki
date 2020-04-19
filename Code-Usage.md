@@ -1,7 +1,7 @@
 Custom troop upgrade paths can also be specified in code.
 
 ## Setup
-Reference `CustomTroopUpgrades.dll` in your module project. Then, either include it in your module's bin/Win64_Shipping_Client folder, or add `CustomTroopUpgrades` as your module dependency. **Do not include the DLL as a sub-module. It's redundant and bad things might happen.**
+Reference CustomTroopUpgrades.dll in your module project. Then, either include it in your module's bin/Win64_Shipping_Client folder, or add `CustomTroopUpgrades` as your module dependency. **Loading the DLL as a sub-module in theory should not cause problems with the original mod or other mods that do the same, but as precautions pleas don't.**
 
 **Note:** both methods have their benefits and drawbacks.
 * On the one hand, adding this mod as your dependency allows your mod to not have to include `CustomTroopUpgrades.dll` every build, but complications might arise if the assembly has its version number updated, and depending on how you wrote your code, your DLLs might not work if this mod is not loaded.
@@ -9,12 +9,17 @@ Reference `CustomTroopUpgrades.dll` in your module project. Then, either include
 
 With these in mind, it is recommended that you do the [XML method](https://github.com/Designer225/CustomTroopUpgrades/wiki/XML-Documentation) instead, as barring major code changes that break existing formats, that should work every update.
 
+## Usage
 All classes can be found in the `CustomTroopUpgrades` namespace.
-* CustomTroopUpgradeOperation (below)
-* CustomTroopUpgrades
-* CustomTroopUpgradesCore
+* [CustomTroopUpgradeOperation](#customtroopupgradeoperation-class) (below) - 
+Represents a custom troop upgrade path that may be added or deleted.
+* [CustomTroopUpgrades](#customtroopupgrades-class) - Represents a set of custom troop upgrades that are applied when a specific module is loaded.
+* [CustomTroopUpgradesCore](#customtroopupgradescore-class) - The entry point for the mod, containing a function that can be used to load your `CustomTroopUpgrades`.
+
+To use, construct several instances of `CustomTroopUpgradeOperation` using the IDs of the `CharacterObject`s you want 
 
 ## CustomTroopUpgradeOperation class
+Represents a custom troop upgrade path that may be added or deleted.
 ```csharp
 public class CustomTroopUpgradeOperation
 {   
@@ -67,6 +72,7 @@ public bool DeleteUpgradePath { get; set; }
 Specifies if this upgrade path should be deleted instead.
 
 ## CustomTroopUpgrades class
+Represents a set of custom troop upgrades that are applied when a specific module is loaded.
 ```csharp
 public class CustomTroopUpgrades
 {
@@ -107,6 +113,7 @@ public CustomTroopUpgradeOperation[] CustomTroopUpgradeOps { get; set; }
 The array that contains all instances of CustomTroopUpgradeOperation.
 
 ## CustomTroopUpgradesCore class
+The entry point for the mod, containing a function that can be used to load your `CustomTroopUpgrades`.
 ```csharp
 public class CustomTroopUpgradesCore : MBSubModuleBase
 {
@@ -135,7 +142,7 @@ public static List<ModuleInfo> Modules { get; private set; }
 ```
 A list of all modules currently active. Only filled after OnGameInitializationFinished() is called. It is recommended that you call `TaleWorlds.Engine.Utilities.GetModuleNames()` and use the result to create `ModuleInfo`s instead, as it is not clear by which order the game loads submodules.
 
-### Methods
+### Functions
 ```csharp
 public override void OnGameInitializationFinished(Game game)
 ```
@@ -147,7 +154,7 @@ Parameters:
 ```csharp
 public static void ApplyOperations(CustomTroopUpgrades upgrades, Game g = null)
 ```
-Applies a set of `CustomTroopUpgrades`, provided the module specified by CustomTroopUpgrades.Module is loaded.
+Applies a set of `CustomTroopUpgrades`, provided the module specified by the `CustomTroopUpgrades.Module` property is loaded.
 
 Parameters:
 * `upgrades` - The set of `CustomTroopUpgrades` to be applied.
