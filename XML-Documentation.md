@@ -23,7 +23,7 @@ Attributes:
 * `DeleteUpgradePath` (optional): Specifies if this upgrade path should be deleted instead. Defaults to `false` if not specified, meaning by default this upgrade path will be added if it does not already exist.
 
 ## Example
-This example XML file, included in the mod, adds units obsoleted by Sturgian and Varyag Troop Overhaul upgrades to their modded counterparts so that they do not miss out on the upgrades.
+This example XML file, included in the mod, adds upgrades from units obsoleted by Sturgian and Varyag Troop Overhaul to their modded counterparts so that they do not miss out on the upgrades.
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <CustomTroopUpgrades Module="SturgianArmyReDone">
