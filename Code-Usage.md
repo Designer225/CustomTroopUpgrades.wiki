@@ -7,7 +7,7 @@ Reference CustomTroopUpgrades.dll in your module project. Then, either include i
 * On the one hand, adding this mod as your dependency allows your mod to not have to include `CustomTroopUpgrades.dll` every build, but complications might arise if the assembly has its version number updated, and depending on how you wrote your code, your DLLs might not work if this mod is not loaded.
 * On the other hand, including the assembly every build avoids both of that, but complications might arise from having multiple copies (and possibly versions) of the assembly loaded at once.
 
-With these in mind, it is recommended that you do the [XML method](https://github.com/Designer225/CustomTroopUpgrades/wiki/XML-Documentation) instead, as barring major code changes that break existing formats, that should work every update.
+With these in mind, it is recommended that you do the [XML method](https://github.com/Designer225/CustomTroopUpgrades/wiki/XML-Documentation) instead, as barring major code changes that break existing formats, that should work every update, and simply does nothing if this mod is not loaded.
 
 ## Usage
 All classes can be found in the `CustomTroopUpgrades` namespace.
