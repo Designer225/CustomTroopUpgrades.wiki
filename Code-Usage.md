@@ -16,7 +16,7 @@ Represents a custom troop upgrade path that may be added or deleted.
 * [CustomTroopUpgrades](#customtroopupgrades-class) - Represents a set of custom troop upgrades that are applied when a specific module is loaded.
 * [CustomTroopUpgradesCore](#customtroopupgradescore-class) - The entry point for the mod, containing a function that can be used to load your `CustomTroopUpgrades`.
 
-To use, construct several instances of `CustomTroopUpgradeOperation` using the IDs of the `CharacterObject`s you want 
+To use, construct several instances of `CustomTroopUpgradeOperation` using the IDs of the `CharacterObject`s you want to use to create upgrade paths that needs to be added or deleted. Then, create a `CustomTroopUpgrades` instance using those `CustomTroopUpgradeOperation` instances as well as the ID of the module that needs to be loaded before your changes can take effect. Finally, call `CustomTroopUpgradesCore.ApplyOperations` with the resulting `CustomTroopUpgrades` instance as parameter to make the changes, assuming the module with the id in `CustomTroopUpgrades.Module` property is active.
 
 ## CustomTroopUpgradeOperation class
 Represents a custom troop upgrade path that may be added or deleted.
