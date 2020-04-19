@@ -61,4 +61,4 @@ Attributes for `CustomTroopUpgrade`:
 * `DeleteUpgradePath` (optional): Specifies if this upgrade path should be deleted instead. Defaults to `false` if not specified, meaning by default this upgrade path will be added if it does not already exist.
 
 ## Limitations
-* Currently, Bannerlord is limited to only 2 upgrades per troop. Any more than that will crash the game when attempting to access the troop's upgrades from the Party menu. The encyclopedia will also be borked. A workaround is to delete an existing upgrade path for every upgrade path you add, _before_ you add the upgrade.
+* Currently, Bannerlord is limited to only 2 upgrades per troop. Any more than that will crash the game when attempting to access the troop's upgrades from the Party menu. The encyclopedia entry for that troop will also be borked. A workaround is to delete an existing upgrade path for every upgrade path you add, _before_ you add the upgrade.
