@@ -49,3 +49,6 @@ Face = TattooTags | HairTags | BeardTags | BodyProperties, // 786948
 AllFlags = /* code omitted but contains all flags */; // 4194303
 ```
 The mod uses bitwise AND to check if a combined flag contains certain flags, and therefore take appropriate action, so bitwise operations can be used to combined flags into a larger number.
+
+### Load Order
+`CustomTroopReplaceOperations` are loaded before `CustomTroopUpgradeOperations`.
