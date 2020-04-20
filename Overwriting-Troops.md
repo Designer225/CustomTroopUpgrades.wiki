@@ -15,9 +15,8 @@ Attributes for `CustomTroopUpgrade`:
 * `ReplaceFlag` (optional): This is used by the mod to determine what parts of `Destination` should be overwritten by the `Source`. The default is 4194303, which indicates that (almost; see notes, above) the entire `Destination` information should be overwritten by the `Source`. 
 
 #### ReplaceFlag
-The mod uses an `int` as a `ReplaceFlag`, and recognizes the following values as valid flags:
+The mod uses an `int` as a `ReplaceFlag`, and defines the following values as valid flags:
 ```csharp
-public const int
 AllFlagsZero = 0,
 Age = 1,
 IsBasicTroop = 1 << 1, // 2
@@ -39,16 +38,25 @@ Traits = 1 << 16, // 65536
 Feats = 1 << 17, // 131072
 HairTags = 1 << 18, // 262144
 BeardTags = 1 << 19, // 524288
-CivilianEquipments = 1 << 20, // 1048576
-BattleEquipments = 1 << 21, // 2097152
+CivilianTemplate = 1 << 20, // 1048576
+BattleTemplate = 1 << 21, // 2097152
+Equipments = 1 << 22, // 4194304
 ```
-The mod also provides the following composite flags:
+The mod also defines the following composite flags in its code:
 ```csharp
-Equipments = CivilianEquipments | BattleEquipments, // 3145728
 Face = TattooTags | HairTags | BeardTags | BodyProperties, // 786948
-AllFlags = /* code omitted but contains all flags */; // 4194303
+AllFlags = /* code omitted but contains all flags */; // 8388607
 ```
 The mod uses bitwise AND to check if a combined flag contains certain flags, and therefore take appropriate action, so bitwise operations can be used to combined flags into a larger number.
+
+For example, this excludes troop upgrades:
+```csharp
+AllFlags ^ UpgradeTargets // 8388607- 32 = 8388575
+```
+Consider carefully what information of `Destination` you want to overwrite with that of `Source`, because that will help you determine the `ReplaceFlag` of the `CustomTroopReplacement`.
+
+### Limitation
+If you apply multiple replace operations to a single troop using the information of multiple other ones, you might end up needing a sizable (in file size) troop XML config in your mod's ModuleData folder. 
 
 ### Load Order
 `CustomTroopReplaceOperations` are loaded before `CustomTroopUpgradeOperations`.
