@@ -1,0 +1,51 @@
+### CustomTroopReplaceOperations
+`CustomTroopReplaceOperations` represents a list of patches for the mod to perform in order to overwrite specific parts of one troop using the information of another.
+```xml
+<CustomTroopReplaceOperations>
+  <CustomTroopReplacement Source="sturgian_warrior_new" Destination="sturgian_warrior" ReplaceFlag="4194303" />
+</CustomTroopReplaceOperations>
+```
+Each `CustomTroopReplacement` is used by the mod to overwrite certain parts of one troop with relevant information of the other. The information to be overwritten depends on the `ReplaceFlag` attribute.
+
+Note: This does not replace `Destination` unit's `StringID` or `_originCharacterStringID` to avoid breaking the game.
+
+Attributes for `CustomTroopUpgrade`:
+* `Source`: The character whose upgrade paths should be modified.
+* `Destination`: The character to whom the `Source` information should be applied to.
+* `ReplaceFlag` (optional): This is used by the mod to determine what parts of `Destination` should be overwritten by the `Source`. The default is 4194303, which indicates that (almost; see notes, above) the entire `Destination` information should be overwritten by the `Source`. 
+
+#### ReplaceFlag
+The mod uses an `int` as a `ReplaceFlag`, and recognizes the following values as valid flags:
+```csharp
+public const int
+AllFlagsZero = 0,
+Age = 1,
+IsBasicTroop = 1 << 1, // 2
+TattooTags = 1 << 2, // 4
+IsSoldier = 1 << 3, // 8
+IsBasicHero = 1 << 4, // 16
+UpgradeTargets = 1 << 5, // 32
+UpgradeRequires = 1 << 6, // 64
+Culture = 1 << 7, // 128
+DefaultGroup = 1 << 8, // 256
+BodyProperties = 1 << 9, // 512
+FormationPositionPreference = 1 << 10, // 1024
+IsFemale = 1 << 11, // 2048
+Level = 1 << 12, // 4096
+Name = 1 << 13, // 8192
+Occupation = 1 << 14, // 16384
+Skills = 1 << 15, // 32768
+Traits = 1 << 16, // 65536
+Feats = 1 << 17, // 131072
+HairTags = 1 << 18, // 262144
+BeardTags = 1 << 19, // 524288
+CivilianEquipments = 1 << 20, // 1048576
+BattleEquipments = 1 << 21, // 2097152
+```
+The mod also provides the following composite flags:
+```csharp
+Equipments = CivilianEquipments | BattleEquipments, // 3145728
+Face = TattooTags | HairTags | BeardTags | BodyProperties, // 786948
+AllFlags = /* code omitted but contains all flags */; // 4194303
+```
+The mod uses bitwise AND to check if a combined flag contains certain flags, and therefore take appropriate action, so bitwise operations can be used to combined flags into a larger number.
