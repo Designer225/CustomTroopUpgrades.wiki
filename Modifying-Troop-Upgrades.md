@@ -12,4 +12,5 @@ Attributes for `CustomTroopUpgrade`:
 * `Destination`: The character to whom the `Source` should upgrade to.
 * `DeleteUpgradePath` (optional): Specifies if this upgrade path should be deleted instead. Defaults to `false` if not specified, meaning by default this upgrade path will be added if it does not already exist.
 
-**Note: Bannerlord is currently limited to 2 upgrades per troop maximum; bad things will happen if this is exceeded. Make sure to delete an upgrade before adding a new one. See [Known Issues](https://github.com/Designer225/CustomTroopUpgrades/wiki#limitations) for more details.**
+### Load Order
+`CustomTroopUpgradeOperations` are loaded after `CustomTroopReplaceOperations`.
