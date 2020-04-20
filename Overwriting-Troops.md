@@ -53,7 +53,7 @@ For example, this excludes troop upgrades:
 ```csharp
 AllFlags ^ UpgradeTargets // 8388607- 32 = 8388575
 ```
-Consider carefully what information of `Destination` you want to overwrite with that of `Source`, because that will help you determine the `ReplaceFlag` of the `CustomTroopReplacement`.
+Consider carefully what information of `Destination` you want to overwrite, because that will help you determine the `ReplaceFlag` of the `CustomTroopReplacement`.
 
 ### Limitation
 If you apply multiple replace operations to a single troop using the information of multiple other ones, you might end up needing a sizable (in file size) troop XML config in your mod's ModuleData folder. 
