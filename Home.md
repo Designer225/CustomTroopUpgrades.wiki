@@ -46,7 +46,7 @@ Within a `CustomTroopUpgrades` node, there are three sub-nodes: `DependentModule
 ```
 Within each `Module` node, specify the module that needs to be loaded before the config can be used.
 
-The mod will always assign `Native`, `SandBoxCore`, `Sandbox`, `StoryMode`, and `CustomBattle` as dependent modules, even if they are not specified in the config. **It is recommended that you specify other dependent modules unless you are only modifying vanilla troop upgrade paths.**
+The mod will always assign `Native`, `SandBoxCore`, `Sandbox`, `StoryMode`, and `CustomBattle` as dependent modules, even if they are not specified in the config. **It is recommended that you specify other dependent modules unless you are only modifying vanilla troops.**
 
 ### Operation Apply Order
 The mod applies all `CustomTroopReplaceOperations` first, then `CustomTroopUpgradeOperations`.
