@@ -10,7 +10,7 @@ If you do create custom troops, you can use this mod to "patch" old units to use
 And more importantly, the mod checks through all currently active modules (including itself) to make sure the changes do not get applied unless the modules that are required for the changes to take effect are loaded.
 
 ## Setup
-All XML config files used by this mod need to be in the CustomTroopUpgradesData directory of your module folder, as this mod only loads data from that folder. **Do not specify these XML files in SubModule.xml as this mod automatically searches for all active mods for the CustomTroopUpgradesData folder and its contents.**
+All XML config files used by this mod need to be in the CustomTroopUpgradesData directory of your module folder, as this mod only loads data from that folder. [These files need to have a format similar to the example config.](https://github.com/Designer225/CustomTroopUpgrades/wiki/Example) **Do not specify these XML files in SubModule.xml as this mod automatically searches for all active mods for the CustomTroopUpgradesData folder and its contents.**
 
 So this might be your module's local file system:
 ```
