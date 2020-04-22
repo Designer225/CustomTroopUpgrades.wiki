@@ -9,7 +9,7 @@ Each `CustomTroopReplacement` is used by the mod to overwrite certain parts of o
 
 Note: This does not replace `Destination` unit's `StringID` or `_originCharacterStringID` to avoid breaking the game.
 
-Attributes for `CustomTroopUpgrade`:
+Attributes for `CustomTroopReplacement`:
 * `Source`: The character whose upgrade paths should be modified.
 * `Destination`: The character to whom the `Source` information should be applied to.
 * `ReplaceFlag` (optional): This is used by the mod to determine what parts of `Destination` should be overwritten by the `Source`. The default is 8388607, which indicates that (almost; see notes, above) the entire `Destination` information should be overwritten by the `Source`. 
