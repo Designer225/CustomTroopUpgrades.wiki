@@ -55,4 +55,4 @@ The mod applies all `CustomTroopReplaceOperations` first, then `CustomTroopUpgra
 * Currently, Bannerlord is limited to only 2 upgrades per troop. Any more than that will crash the game when attempting to access the troop's upgrades from the Party menu. The encyclopedia entry for that troop will also be borked. A workaround is to delete an existing upgrade path for every upgrade path you add, _before_ you add the upgrade.
 
 ## Troubleshooting
-This mod will (usually) not crash the game if it encounters a problem; it instead outputs the error information to `rgl_log_x.txt` in `C:\ProgramData\Mount and Blade II Bannerlord\logs` folder. When you report an issue, make sure to include that file in your report; I cannot help you without it.
+This mod will (usually) not crash the game if it encounters a problem; it instead outputs the error information to `rgl_log_x.txt` in `C:\ProgramData\Mount and Blade II Bannerlord\logs` folder (usually). When you report an issue, make sure to include that file in your report; I cannot help you without it.
