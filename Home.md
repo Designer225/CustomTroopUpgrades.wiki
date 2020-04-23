@@ -20,6 +20,7 @@ So this might be your module's local file system:
 |-CustomTroopUpgradesData
   |-<your troop upgrade config files here, all XMLs>
 ```
+The replacement troop definitions go where they usually go - i.e. ModuleData folder. You use this mod's replace operations (see [Overwriting Troops](https://github.com/Designer225/CustomTroopUpgrades/wiki/Overwriting-Troops)) to updates troops to use their replacements' stats.
 
 Barring format-breaking changes, the XML configs should work every update. They will do nothing without this mod, but that is fine.
 
