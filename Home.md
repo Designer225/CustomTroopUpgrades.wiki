@@ -12,6 +12,8 @@ And more importantly, the mod checks through all currently active modules (inclu
 ## Setup
 All XML config files used by this mod need to be in the CustomTroopUpgradesData directory of your module folder, as this mod only loads data from that folder. [These files need to have a format similar to the example config.](https://github.com/Designer225/CustomTroopUpgrades/wiki/Example) **Do not specify these XML files in SubModule.xml as this mod automatically searches for all active mods for the CustomTroopUpgradesData folder and its contents.**
 
+The replacement troop definition files (e.g. `spnpccharacters.xml`) go where they usually go - i.e. the ModuleData folder. You use this mod's replace operations (see [Overwriting Troops](https://github.com/Designer225/CustomTroopUpgrades/wiki/Overwriting-Troops)) to updates other troops to use their replacements' stats. **Do not put troop definition files in CustomTroopUpgradesData - they will not be loaded. Put them in ModuleData folder as normal, and reference them in your mod's SubModule.xml file.**
+
 So this might be your module's local file system:
 ```
 <YourModule>
@@ -20,7 +22,6 @@ So this might be your module's local file system:
 |-CustomTroopUpgradesData
   |-<your troop upgrade config files here, all XMLs>
 ```
-The replacement troop definitions go where they usually go - i.e. ModuleData folder. You use this mod's replace operations (see [Overwriting Troops](https://github.com/Designer225/CustomTroopUpgrades/wiki/Overwriting-Troops)) to updates troops to use their replacements' stats.
 
 Barring format-breaking changes, the XML configs should work every update. They will do nothing without this mod, but that is fine.
 
