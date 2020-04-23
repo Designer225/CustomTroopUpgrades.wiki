@@ -1,5 +1,11 @@
 ## Example
 This example XML file, included in the mod, overwrites vanilla units with their modded counterparts from Sturgian and Varyag Troop Overhaul, then fixes the resulting troop tree with respect to both vanilla units and the new modded units.
+
+The first thing you will notice is the `DependentModules` array node. You should specify the modules that need to be loaded first here.
+
+The next thing is the `CustomTroopUpgradeOperations` array node and its `CustomTroopUpgrade` subnodes. You can reconfigure troop upgrade paths here.
+
+The last thing is the `CustomTroopReplaceOperations` array node and its `CustomTroopReplacement` subnodes. You can specify which troops should be overwritten, and by what other troop, here. They should be different troops; if both are the same troop, you are effectively overwriting a troop with itself. Which is saying, in so many words, that you are doing nothing.
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <!-- This is an example XML file that show how this mod can be used. It is designed to work with Sturgian and Varyag Troop Overhaul; without it, this is not loaded. -->
