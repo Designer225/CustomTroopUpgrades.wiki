@@ -20,7 +20,8 @@ So this might be your module's local file system:
 |-SubModule.xml
 |-<other folders, e.g. bin>
 |-ModuleData
-  |-<your troop definition file.xml>
+  |-<your troop definition files, all XMLs>
+  |-<other stuff that makes your troops work>
 |-CustomTroopUpgradesData
   |-<your troop upgrade config files here, all XMLs>
 ```
