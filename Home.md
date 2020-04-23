@@ -23,7 +23,7 @@ So this might be your module's local file system:
   |-<your troop definition files, all XMLs>
   |-<other stuff that makes your troops work>
 |-CustomTroopUpgradesData
-  |-<your troop upgrade config files here, all XMLs>
+  |-<your troop upgrade/replace config files here, all XMLs>
 ```
 
 Barring format-breaking changes, the XML configs should work every update. They will do nothing without this mod, but that is fine.
