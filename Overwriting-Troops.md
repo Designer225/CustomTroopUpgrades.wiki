@@ -2,9 +2,11 @@
 `CustomTroopReplaceOperations` represents a list of patches for the mod to perform in order to overwrite specific parts of one troop using the information of another.
 ```xml
 <CustomTroopReplaceOperations>
-  <CustomTroopReplacement Source="sturgian_warrior_new" Destination="sturgian_warrior" ReplaceFlag="4194303" />
+  <CustomTroopReplacement Source="sturgian_warrior_new" Destination="sturgian_warrior" ReplaceFlag="8388607" />
 </CustomTroopReplaceOperations>
 ```
+_The above snippet shows troop `sturgian_warrior_new` being used to overwrite `sturgian_warrior` with a flag of `8388607`, indicating that almost everything about `sturgian_warrior` are to be overwritten._
+
 Each `CustomTroopReplacement` is used by the mod to overwrite certain parts of one troop with relevant information of the other. The information to be overwritten depends on the `ReplaceFlag` attribute.
 
 Note: This does not replace `Destination` unit's `StringID` or `_originCharacterStringID` to avoid breaking the game.
