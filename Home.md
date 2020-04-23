@@ -18,7 +18,9 @@ So this might be your module's local file system:
 ```
 <YourModule>
 |-SubModule.xml
-|-<other folders, e.g. bin, ModuleData>
+|-<other folders, e.g. bin>
+|-ModuleData
+  |-<your troop definition file.xml>
 |-CustomTroopUpgradesData
   |-<your troop upgrade config files here, all XMLs>
 ```
