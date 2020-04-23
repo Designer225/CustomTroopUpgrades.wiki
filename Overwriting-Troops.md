@@ -14,6 +14,8 @@ Attributes for `CustomTroopReplacement`:
 * `Destination`: The character to whom the `Source` information should be applied to.
 * `ReplaceFlag` (optional): This is used by the mod to determine what parts of `Destination` should be overwritten by the `Source`. The default is 8388607, which indicates that (almost; see notes, above) the entire `Destination` information should be overwritten by the `Source`. 
 
+Both `Source` and `Destination` must be troops defined in troop definition files (e.g. `spnpccharacters.xml`).
+
 #### ReplaceFlag
 The mod uses an `int` as a `ReplaceFlag`, and defines the following values as valid flags:
 ```csharp
