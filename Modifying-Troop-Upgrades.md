@@ -5,6 +5,8 @@
   <CustomTroopUpgrade Source="sturgian_warrior" Destination="sturgian_soldier" DeleteUpgradePath="true" />
 </CustomTroopUpgradeOperations>
 ```
+_The above snippet shows that the upgrade path from `sturgian_warrior` to `sturgian_soldier` is to be deleted._
+
 Each `CustomTroopUpgrade` is used by the mod to either add a new upgrade path, assuming the upgrade does not already exist, or delete an existing one.
 
 Attributes for `CustomTroopUpgrade`:
