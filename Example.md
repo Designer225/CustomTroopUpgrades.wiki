@@ -1,5 +1,5 @@
 ## Example
-This example XML file, included in the mod, overwrites vanilla units with their modded counterparts from Sturgian and Varyag Troop Overhaul, then fixes the resulting troop tree with respect to both vanilla units and the new modded units.
+This example XML file overwrites vanilla units with their modded counterparts from Sturgian and Varyag Troop Overhaul, then fixes the resulting troop tree with respect to both vanilla units and the new modded units.
 
 The first thing you will notice is the `DependentModules` array node. You should specify the modules that need to be loaded first here.
 
