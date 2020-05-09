@@ -16,7 +16,7 @@ Attributes for `CustomTroopUpgrade`:
 * `Source`: The character whose upgrade paths should be modified.
 * `Destination`: The character to whom the `Source` should upgrade to.
 * `Replaces` (optional): Specifies that the upgrade path from `Source` to this character be replaced with one from `Source` to `Destination`. Specifying this attribute will cause the mod to ignore `DeleteUpgradePath`, below.
-* `DeleteUpgradePath` (optional): Specifies if this upgrade path should be deleted instead. Defaults to `false` if not specified, meaning by default this upgrade path will be added if it does not already exist.
+* `DeleteUpgradePath` (optional): Specifies if this upgrade path should be deleted instead. Defaults to `false` if not specified, meaning by default this upgrade path will be added if it does not already exist. This is ignored if `Replaces`, above, is specified.
 
 ### Load Order
 `CustomTroopUpgradeOperations` are loaded after `CustomTroopReplaceOperations`.
