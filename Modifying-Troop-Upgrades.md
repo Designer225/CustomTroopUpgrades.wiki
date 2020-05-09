@@ -1,5 +1,5 @@
 ### CustomTroopUpgradeOperations
-`CustomTroopUpgradeOperations` represents a list of patches for the mod to perform in order to add or remove troop upgrade paths.
+`CustomTroopUpgradeOperations` represents a list of patches for the mod to perform in order to add, remove, or replace troop upgrade paths.
 ```xml
 <CustomTroopUpgradeOperations>
   <CustomTroopUpgrade Source="sturgian_recruit" Destination="sturgian_warrior" Replaces="sturgian_warrior_new"/>
