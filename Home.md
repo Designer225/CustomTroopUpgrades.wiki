@@ -40,7 +40,7 @@ Attributes:
 
 **Note: the mod loads configs first by `Priority`, then by the contents of `DependentModules` (see below). So if two configs have the same priority, the config with more dependent modules will load later than the other one. If both have the same number of modules, then the config whose DependentModule IDs are "ahead" of those of the other (see [String.CompareTo](https://docs.microsoft.com/en-us/dotnet/api/system.string.compareto) function at MS Docs) will load earlier. This might cause issues with compatibility patches; for that reason, you should specify a `Priority` value for compatibility patches and related things.**
 
-Within a `CustomTroopUpgrades` node, there are three sub-nodes: `DependentModules`, covered below, and [`CustomTroopReplaceOperations`](https://github.com/Designer225/CustomTroopUpgrades/wiki/Modifying-Troop-Upgrades) and [`CustomTroopUpgradeOperations`](https://github.com/Designer225/CustomTroopUpgrades/wiki/Overwriting-Troops), which have their own pages.
+Within a `CustomTroopUpgrades` node, there are three sub-nodes: `DependentModules`, covered below, and [`CustomTroopUpgradeOperations`](https://github.com/Designer225/CustomTroopUpgrades/wiki/Modifying-Troop-Upgrades) and [`CustomTroopReplaceOperations`](https://github.com/Designer225/CustomTroopUpgrades/wiki/Overwriting-Troops), which have their own pages.
 
 ### DependentModules
 `DependentModules`, as the name suggest, represent modules that need to be loaded before the config can take effect.
