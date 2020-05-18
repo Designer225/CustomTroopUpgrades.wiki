@@ -49,7 +49,7 @@ Within a `CustomTroopUpgrades` node, there are three sub-nodes: `DependentModule
   <Module>SturgianArmyReDone</Module>
 </DependentModules>
 ```
-Within each `Module` node, specify the module that needs to be loaded before the config can be used.
+Within each `Module` node, specify the IDs of modules that need to be loaded before the config can be used.
 
 The mod will always assign `Native`, `SandBoxCore`, `Sandbox`, `StoryMode`, and `CustomBattle` as dependent modules, even if they are not specified in the config. **It is recommended that you specify other dependent modules unless you are only modifying vanilla troops.**
 
