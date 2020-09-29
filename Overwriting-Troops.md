@@ -45,7 +45,7 @@ BeardTags = 1 << 19, // 524288
 CivilianTemplate = 1 << 20, // 1048576
 BattleTemplate = 1 << 21, // 2097152
 Equipments = 1 << 22, // 4194304
-IsTemplate = 1 << 23, // 8388608
+IsTemplate = 1 << 23, // 8388608 - includes both is_template and is_child_template
 Persona = 1 << 24, // 16777216
 ```
 The mod also defines the following flags as alternatives to a few of the above:
